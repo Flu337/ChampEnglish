@@ -1,0 +1,117 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id                  Int       @id @default(autoincrement())
+  telegramId          BigInt    @unique
+  username            String?
+  firstName           String
+  englishLevel        String?
+  diagnosticCompleted Int       @default(0)
+  xp                  Int       @default(0)
+  streak              Int       @default(0)
+  lastLessonAt        DateTime?
+  lastActiveAt        DateTime  @default(now())
+  lastReminderAt      DateTime?
+  hearts              Int       @default(5)
+  lastHeartRegenAt    DateTime  @default(now())
+  proUntil            DateTime?
+  freeLessonPasses    Int       @default(0)
+  createdAt           DateTime  @default(now())
+  progress            UserLevelProgress[]
+  payments            Payment[]
+  attempt             Attempt?
+  ad                  AdTicket?
+}
+
+model Unit {
+  id            Int     @id
+  title         String
+  description   String
+  order         Int     @unique
+  requiredLevel String
+  levels        Level[]
+}
+
+model Level {
+  id           Int      @id
+  unitId       Int
+  unit         Unit     @relation(fields: [unitId], references: [id])
+  title        String
+  order        Int
+  isDiagnostic Boolean  @default(false)
+  xpReward     Int
+  questions    Question[]
+  progress     UserLevelProgress[]
+  attempts     Attempt[]
+
+  @@unique([unitId, order])
+}
+
+model Question {
+  id                Int    @id
+  levelId           Int
+  level             Level  @relation(fields: [levelId], references: [id])
+  type              String
+  prompt            String
+  optionsJson       Json
+  correctAnswerJson Json
+  explanation       String
+  difficulty        String
+  order             Int
+
+  @@unique([levelId, order])
+}
+
+model UserLevelProgress {
+  id          Int       @id @default(autoincrement())
+  userId      Int
+  user        User      @relation(fields: [userId], references: [id])
+  levelId     Int
+  level       Level     @relation(fields: [levelId], references: [id])
+  completed   Boolean   @default(false)
+  score       Int
+  xpEarned    Int
+  completedAt DateTime
+
+  @@unique([userId, levelId])
+  @@index([completedAt])
+}
+
+model Attempt {
+  id          String  @id @default(uuid())
+  userId      Int     @unique
+  user        User    @relation(fields: [userId], references: [id])
+  levelId     Int
+  level       Level   @relation(fields: [levelId], references: [id])
+  cursor      Int     @default(0)
+  correct     Int     @default(0)
+  finished    Boolean @default(false)
+  lastReply   Json?
+}
+
+model AdTicket {
+  id          String    @id @default(uuid())
+  userId      Int       @unique
+  user        User      @relation(fields: [userId], references: [id])
+  kind        String
+  createdAt   DateTime  @default(now())
+  verifiedAt  DateTime?
+  claimedAt   DateTime?
+}
+
+model Payment {
+  id                      Int      @id @default(autoincrement())
+  userId                  Int
+  user                    User     @relation(fields: [userId], references: [id])
+  telegramPaymentChargeId String   @unique
+  amountStars             Int
+  status                  String
+  createdAt               DateTime @default(now())
+}

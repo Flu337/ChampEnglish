@@ -1,0 +1,205 @@
+[
+  {"title":"Стартовая площадка","description":"Три коротких урока помогут найти твою точку старта.","level":"A1","lessons":[
+    ["Первое знакомство",[
+      ["choice","Как представиться новому знакомому?","Nice to meet you! | See you tomorrow! | I'm running late. | My name is Alex.","My name is Alex.","My name is… — «Меня зовут…»."],
+      ["gap","My sister ___ a teacher.","am | are | is | be","is","С he, she и it используем is."],
+      ["build","Собери: «Я живу в Лондоне».","London | I | in | live","I live in London","Сначала кто (I), затем действие (live) и место (in London)."],
+      ["choice","Что значит «a glass of water»?","Чашка чая | Стакан воды | Бутылка сока | Кружка молока","Стакан воды","A glass — стакан, water — вода."],
+      ["gap","We ___ lunch at one every day.","has | having | have | had","have","Every day указывает на привычку: we have lunch."]
+    ]],
+    ["Вчера и сегодня",[
+      ["gap","Yesterday we ___ a little café near the station.","find | found | finding | finds","found","Find — неправильный глагол: find → found."],
+      ["choice","Тебе предлагают ещё чай. Как вежливо отказаться?","Here you are. | Never mind the gap. | No, thank you. | Yes, I do.","No, thank you.","No, thank you — простой вежливый отказ."],
+      ["build","Собери: «Ты когда-нибудь был в Риме?»","ever | Rome | you | to | Have | been","Have you ever been to Rome","Об опыте спрашивают Have you ever been to…?"],
+      ["gap","I was cooking when the phone ___.","rings | ringing | rang | has rung","rang","Короткое событие на фоне длительного действия — Past Simple."],
+      ["choice","Что означает «I used to walk to school»?","Я привыкаю к школе | Раньше я ходил в школу пешком | Мне нужно идти в школу | Я сейчас иду в школу","Раньше я ходил в школу пешком","Used to описывает прошлую привычку."]
+    ]],
+    ["Шаг вперёд",[
+      ["gap","If I ___ more time, I would join the club.","have | had | will have | would have","had","Второй тип условных предложений: if + Past Simple, would + глагол.","B1"],
+      ["build","Собери: «Мне бы хотелось лучше её знать».","better | I | her | knew | wish | I","I wish I knew her better","I wish + Past Simple выражает желание изменить настоящее."],
+      ["choice","Как сказать, что встречу перенесли на потом?","They put the meeting off. | They put the meeting out. | They put the meeting up. | They put the meeting on.","They put the meeting off.","Put off — отложить на более позднее время."],
+      ["gap","By the time we got there, the train ___.","has left | leaves | was leaving tomorrow | had left","had left","Поезд ушёл до другого события в прошлом: Past Perfect."],
+      ["gap","I regret ___ you that your flight has been cancelled.","inform | to inform | informed | to informing","to inform","Regret to inform — официальная формула для сообщения плохой новости."]
+    ]]
+  ]},
+  {"title":"Первые шаги","description":"Представься, закажи кофе и расскажи о своём дне.","level":"A1","lessons":[
+    ["Привет, мир!",[
+      ["choice","Как поздороваться утром?","Good night! | Good morning! | Goodbye! | See you!","Good morning!","Morning — утро. Good morning! говорят при встрече."],
+      ["gap","Hello! I ___ Nina.","is | are | am | be","am","После I нужна форма am."],
+      ["build","Собери: «Рад познакомиться».","meet | to | you | Nice","Nice to meet you","Nice to meet you — приветствие при первом знакомстве."],
+      ["choice","Как спросить имя собеседника?","How old are you? | Where are you? | What's your name? | Are you ready?","What's your name?","What's — сокращение от What is."],
+      ["gap","This ___ my friend, Ben.","are | am | be | is","is","This is… — так представляют человека рядом."]
+    ]],
+    ["За стойкой кафе",[
+      ["choice","Как заказать кофе?","A coffee, please. | I'm coffee. | Coffee is closed. | My name is coffee.","A coffee, please.","Please делает короткий заказ вежливым."],
+      ["gap","I'd like ___ apple juice, please.","many | some | a few | these","some","Juice — неисчисляемое существительное. Some — немного."],
+      ["build","Собери: «Можно мне меню?»","the | I | menu | have | Can","Can I have the menu","Can I have…? — вежливая просьба."],
+      ["choice","Тебя спрашивают «For here or to go?». О чём речь?","О цене | О размере чашки | Здесь или с собой | Об оплате картой","Здесь или с собой","To go в кафе означает «с собой»."],
+      ["gap","Two cups ___ tea, please.","at | in | from | of","of","A cup of tea — чашка чая."]
+    ]],
+    ["Моя семья",[
+      ["choice","Кто такой «uncle»?","Дядя | Племянник | Дедушка | Двоюродный брат","Дядя","Uncle — брат родителя или муж тёти."],
+      ["gap","My parents ___ in Bristol.","lives | living | live | is","live","Parents — множественное число, поэтому live без -s."],
+      ["build","Собери: «У меня две сестры».","two | have | sisters | I","I have two sisters","После two используем множественное число sisters."],
+      ["gap","This is Mia. ___ brother is six.","His | Their | Her | Our","Her","Her brother — её брат."],
+      ["choice","«I'm an only child» означает…","Я старший ребёнок | Я единственный ребёнок | Я младший ребёнок | У меня близнец","Я единственный ребёнок","An only child растёт без братьев и сестёр."]
+    ]],
+    ["Обычный день",[
+      ["gap","Sam ___ up at seven.","get | getting | gets | to get","gets","В Present Simple после he/she добавляем -s."],
+      ["build","Собери: «Мы завтракаем дома».","home | have | at | We | breakfast","We have breakfast at home","Have breakfast — завтракать; at home — дома."],
+      ["choice","Как сказать «чистить зубы»?","wash the dishes | brush my teeth | get dressed | go to bed","brush my teeth","Brush — чистить щёткой, teeth — зубы."],
+      ["gap","I start work ___ nine.","on | in | at | from","at","Перед точным временем ставим at."],
+      ["choice","«I hardly ever drive» — это…","Я всегда за рулём | Я вожу быстро | Я почти никогда не вожу | Я учусь водить","Я почти никогда не вожу","Hardly ever — почти никогда."]
+    ]],
+    ["Дом и вещи",[
+      ["choice","Где обычно стоит «a fridge»?","В саду | На кухне | В коридоре | В гараже","На кухне","A fridge — холодильник."],
+      ["gap","There ___ two chairs by the window.","is | am | be | are","are","There are используется с множественным числом."],
+      ["build","Собери: «Ключ на столе».","on | key | table | the | The | is","The key is on the table","On — на поверхности."],
+      ["gap","I sleep in my ___.","bathroom | bedroom | kitchen | hall","bedroom","Bedroom — спальня."],
+      ["choice","Что значит «next to the sofa»?","Под диваном | Над диваном | Вместо дивана | Рядом с диваном","Рядом с диваном","Next to обозначает соседство."]
+    ]],
+    ["На рынке",[
+      ["gap","How ___ are these apples per kilo?","many | much | long | often","much","How much? — вопрос о цене."],
+      ["choice","Что попросить для покупок?","a receipt book | a ticket | a shopping bag | a bill of sale","a shopping bag","A shopping bag — сумка или пакет для покупок."],
+      ["build","Собери: «Мне нужны три лимона».","three | need | lemons | I","I need three lemons","После three — lemons с окончанием -s."],
+      ["gap","Do you have ___ fresh bread?","a | many | any | these","any","В нейтральных вопросах с bread используем any."],
+      ["choice","Что значит «Keep the change»?","Можно сдачу? | Сдачи не надо | Разменяйте деньги | Оставьте чек","Сдачи не надо","Change здесь означает сдачу."]
+    ]]
+  ]},
+  {"title":"Городские истории","description":"Спроси дорогу, встреться с друзьями и найди свой поезд.","level":"A2","lessons":[
+    ["Как пройти?",[
+      ["gap","Turn left ___ the traffic lights.","on | by way | at | into","at","At the traffic lights — у светофора."],
+      ["build","Собери: «Идите прямо до моста».","the | Go | bridge | to | straight","Go straight to the bridge","Go straight — идите прямо."],
+      ["choice","Что значит «across from the bank»?","Внутри банка | За банком | Напротив банка | Далеко от банка","Напротив банка","Across from — на противоположной стороне."],
+      ["gap","Is the museum far ___ here?","of | from | with | into","from","Far from… — далеко от…"],
+      ["choice","Как привлечь внимание прохожего?","Excuse me. | Come on! | So what? | Just wait.","Excuse me.","Excuse me — вежливое начало вопроса к незнакомцу."]
+    ]],
+    ["На вокзале",[
+      ["choice","Где искать «platform four»?","У выхода четыре | На четвёртой платформе | В четвёртом вагоне | В четвёртом ряду","На четвёртой платформе","Platform — платформа, с которой садятся в поезд."],
+      ["gap","A return ___ to York, please.","seatbelt | gate | ticket | fee","ticket","A return ticket — билет туда и обратно."],
+      ["build","Собери: «Когда отправляется поезд?»","train | leave | does | When | the","When does the train leave","Вопрос о расписании: When does + подлежащее + глагол?"],
+      ["gap","We arrived ___ the station early.","to | at | of | from","at","Arrive at — прибывать в конкретное место."],
+      ["choice","Что означает «The train is delayed»?","Поезд переполнен | Поезд отменён | Поезд задерживается | Поезд уже прибыл","Поезд задерживается","Delayed — с опозданием; cancelled — отменён."]
+    ]],
+    ["Планы на выходные",[
+      ["gap","We're going ___ visit a gallery.","at | for | on | to","to","Be going to + глагол выражает план."],
+      ["choice","Как предложить погулять?","Shall we go for a walk? | Do we walk yesterday? | Are you a walker? | Have a nice walk!","Shall we go for a walk?","Shall we…? — предложение сделать что-то вместе."],
+      ["build","Собери: «Давай встретимся в полдень».","noon | meet | at | Let's","Let's meet at noon","Let's — предложение, at noon — в полдень."],
+      ["gap","Are you free ___ Saturday?","at | in | on | by way of","on","Перед днём недели ставим on."],
+      ["choice","Друг пишет «Sounds good!». Он…","Согласен | Не слышит | Извиняется | Опаздывает","Согласен","Sounds good! — «Отличная идея!»."]
+    ]],
+    ["В магазине",[
+      ["choice","Как попросить примерить куртку?","Can I try it on? | Can I turn it in? | Can I drop it off? | Can I put it out?","Can I try it on?","Try on — примерять одежду."],
+      ["gap","These shoes are too small. Have you got a ___ size?","biggest | bigger | more big | most big","bigger","Сравнительная степень big — bigger."],
+      ["build","Собери: «Я просто смотрю, спасибо».","looking | thanks | just | I'm","I'm just looking thanks","I'm just looking — ответ, если помощь продавца пока не нужна."],
+      ["gap","I paid ___ card.","with a cash | of | by | into","by","Pay by card — платить картой."],
+      ["choice","«It's on sale» в американском магазине значит…","Нет в наличии | Под заказ | Только за наличные | Продаётся со скидкой","Продаётся со скидкой","В американском английском on sale часто означает «со скидкой»."]
+    ]],
+    ["В библиотеке",[
+      ["gap","Can I ___ this book for a week?","lend | borrow | keep on | owe","borrow","Borrow — брать на время, lend — давать."],
+      ["build","Собери: «Когда вернуть книгу?»","it | is | due | When","When is it due","Due — подлежащий возврату к определённому сроку."],
+      ["choice","Что такое «library card»?","Карта города | Открытка | Читательский билет | Закладка","Читательский билет","По library card выдают книги."]
+    ]],
+    ["Прогноз погоды",[
+      ["gap","Take an umbrella. It ___ rain later.","has | might | does | is","might","Might — возможно, но не точно."],
+      ["choice","Что значит «a light breeze»?","Гроза | Сильный снег | Жара | Лёгкий ветерок","Лёгкий ветерок","Breeze — слабый ветер."],
+      ["build","Собери: «На улице становится холоднее».","colder | getting | outside | It's","It's getting colder outside","Get + прилагательное — становиться каким-либо."]
+    ]]
+  ]},
+  {"title":"Дальние маршруты","description":"Уверенно общайся в поездках и делись впечатлениями.","level":"B1","lessons":[
+    ["У стойки регистрации",[
+      ["gap","I'd like to check ___ for my flight.","out | off | in | by","in","Check in — зарегистрироваться на рейс."],
+      ["build","Собери: «У меня только ручная кладь».","luggage | only | hand | have | I","I only have hand luggage","Hand luggage — ручная кладь."],
+      ["choice","Что такое «boarding pass»?","Паспорт | Посадочный талон | Виза | Страховка","Посадочный талон","Boarding — посадка на транспорт."]
+    ]],
+    ["Номер в отеле",[
+      ["choice","Как попросить тихий номер?","Is dinner ready? | Can I check out? | Could I have a quiet room? | Is my train late?","Could I have a quiet room?","Could I have…? звучит вежливо."],
+      ["gap","Breakfast is included ___ the price.","at | for | by | in","in","Included in the price — включено в стоимость."],
+      ["build","Собери: «Я забронировал одноместный номер».","room | a | booked | single | I","I booked a single room","Single room — номер для одного."]
+    ]],
+    ["Если потерялся",[
+      ["gap","If we get lost, we ___ ask for directions.","had | were | will | did","will","Реальное условие: if + Present Simple, will + глагол."],
+      ["choice","Что означает «landmark» на карте?","Переулок | Ориентир | Граница | Тупик","Ориентир","Landmark — приметный объект."],
+      ["build","Собери: «Покажи мне, где мы».","we | me | are | Show | where","Show me where we are","В косвенном вопросе порядок слов прямой."]
+    ]],
+    ["Смена планов",[
+      ["gap","The tour was cancelled ___ the storm.","although | despite | because of | since then","because of","Because of + существительное указывает причину."],
+      ["build","Собери: «Можно перенести нашу поездку?»","trip | reschedule | our | we | Can","Can we reschedule our trip","Reschedule — назначить другое время."],
+      ["choice","Что такое «a full refund»?","Новый маршрут | Полная предоплата | Надбавка | Полный возврат денег","Полный возврат денег","Refund — возврат денег."]
+    ]],
+    ["Впечатления",[
+      ["gap","It's the best view I've ___ seen.","yet | ever | already yet | still","ever","Superlative + ever — лучший за весь опыт."],
+      ["choice","Что значит «breathtaking»?","Захватывающий дух | Душный | Скучный | Ветреный","Захватывающий дух","Breathtaking описывает сильное восхищение."],
+      ["build","Собери: «Я никогда не видел ледник».","a | never | glacier | seen | I've","I've never seen a glacier","Present Perfect описывает жизненный опыт."]
+    ]],
+    ["Письмо другу",[
+      ["choice","Как дружески закончить письмо?","Dear Sir or Madam | Take care! | Yours faithfully, Director | To whom it may concern","Take care!","Take care! — «Береги себя!»."],
+      ["gap","I look forward to ___ from you.","hear | heard | hearing | hears","hearing","To здесь предлог, после него — форма на -ing."],
+      ["build","Собери: «Надеюсь, у тебя всё хорошо».","well | you're | hope | I | doing","I hope you're doing well","Doing well — хорошо себя чувствовать, преуспевать."]
+    ]]
+  ]},
+  {"title":"Своя точка зрения","description":"Сравнивай идеи, приводи доводы и веди дискуссию.","level":"B2","lessons":[
+    ["Начало дискуссии",[
+      ["gap","As far as I'm ___, the plan is realistic.","concern | concerns | concerned | concerning","concerned","As far as I'm concerned — что касается моего мнения."],
+      ["build","Собери: «Позволь мне кое-что уточнить».","clarify | me | something | Let","Let me clarify something","Let me + глагол — позволь мне…"],
+      ["choice","Выбери мягкое несогласие.","Obviously not. | I see it differently. | Stop talking. | What nonsense!","I see it differently.","Эта фраза оставляет пространство для диалога."]
+    ]],
+    ["За и против",[
+      ["gap","___ the cost, the project is worth doing.","Although | Even | Despite | However","Despite","Despite + существительное — несмотря на."],
+      ["choice","Что обозначает «drawback»?","Преимущество | Недостаток | Решение | Итог","Недостаток","A drawback — отрицательная сторона."],
+      ["build","Собери: «Плюсы перевешивают минусы».","cons | pros | the | The | outweigh","The pros outweigh the cons","Outweigh — быть более весомым."]
+    ]],
+    ["Достоверные источники",[
+      ["choice","«Reliable evidence» — это…","Новый слух | Надёжные доказательства | Смелая гипотеза | Личная догадка","Надёжные доказательства","Reliable — заслуживающий доверия."],
+      ["gap","The findings are consistent ___ earlier research.","of | on | at | with","with","Consistent with — согласуется с."],
+      ["build","Собери: «Каковы твои источники?»","sources | are | your | What","What are your sources","Source — источник информации."]
+    ]],
+    ["Гипотезы",[
+      ["gap","If we had left earlier, we ___ have caught it.","will | are | would | do","would","Third conditional: if + had + V3, would have + V3."],
+      ["build","Собери: «Это могло бы сработать».","worked | could | It | have","It could have worked","Could have + причастие — нереализованная возможность."],
+      ["choice","Что означает «suppose that…»?","Докажи, что… | Забудь, что… | Отрицай, что… | Предположим, что…","Предположим, что…","Suppose вводит гипотетическую ситуацию."]
+    ]],
+    ["Компромисс",[
+      ["choice","«Meet halfway» в переговорах значит…","Уйти раньше | Пойти на компромисс | Прервать встречу | Начать сначала","Пойти на компромисс","Обе стороны делают шаг навстречу."],
+      ["gap","I'm willing to agree, provided ___ we review it later.","which | then | that | than","that","Provided that — при условии, что."],
+      ["build","Собери: «Мы можем найти общий язык».","ground | common | find | can | We","We can find common ground","Common ground — общая позиция."]
+    ]],
+    ["Подводим итог",[
+      ["gap","To sum ___, the benefits outweigh the risks.","in | out | by | up","up","To sum up — подводя итог."],
+      ["build","Собери: «Давайте вернёмся к главному».","point | the | to | return | main | Let's","Let's return to the main point","Main point — основная мысль."],
+      ["choice","Что значит «in a nutshell»?","С большим трудом | Втайне | В двух словах | При случае","В двух словах","Так вводят краткое изложение."]
+    ]]
+  ]},
+  {"title":"Язык в деталях","description":"Различай оттенки смысла и выбирай точные слова.","level":"B2","lessons":[
+    ["Уместный тон",[
+      ["gap","Would you mind ___ the window?","close | closing | closed | to close","closing","Would you mind + -ing — вежливая просьба."],
+      ["choice","Что уместнее в официальном письме?","Hey there! | Gimme a call. | I am writing to enquire… | What's up?","I am writing to enquire…","Enquire — официальный вариант «узнать»."],
+      ["build","Собери: «Буду признателен за ответ».","reply | appreciate | a | I'd","I'd appreciate a reply","I'd appreciate… смягчает просьбу."]
+    ]],
+    ["Скрытый смысл",[
+      ["choice","«I'm not entirely convinced» — это…","Восторг | Осторожное сомнение | Полный отказ говорить | Благодарность","Осторожное сомнение","Not entirely смягчает несогласие."],
+      ["gap","She hinted ___ a possible delay.","to | at | for | off","at","Hint at — намекать на."],
+      ["build","Собери: «Читай между строк».","lines | between | Read | the","Read between the lines","Идиома означает «понимать невысказанное»."]
+    ]],
+    ["Устойчивые пары",[
+      ["gap","We need to ___ a decision.","do | set | make | take up","make","Make a decision — принять решение."],
+      ["build","Собери: «Удели внимание деталям».","detail | attention | Pay | to","Pay attention to detail","Pay attention to — обращать внимание на."],
+      ["choice","Какая пара слов естественна?","strong rain | big rain | heavy rain | wide rain","heavy rain","Heavy rain — сильный дождь."]
+    ]],
+    ["Рассказ в прошлом",[
+      ["gap","She was tired because she ___ all night.","is working | has worked | works | had been working","had been working","Длительность до момента в прошлом — Past Perfect Continuous."],
+      ["choice","«Meanwhile» в рассказе значит…","Тем временем | Поэтому | К сожалению | В итоге","Тем временем","Meanwhile связывает параллельные события."],
+      ["build","Собери: «Я уже слышал эту историю».","before | heard | story | had | the | I","I had heard the story before","Had heard показывает более раннее событие."]
+    ]],
+    ["Выводы и догадки",[
+      ["gap","Her coat is gone. She must ___ left already.","has | be | have | had","have","Must have + V3 — уверенный вывод о прошлом."],
+      ["build","Собери: «Возможно, он забыл».","forgotten | may | He | have","He may have forgotten","May have + V3 — предположение о прошлом."],
+      ["choice","Что означает «That's unlikely»?","Это обязательно | Это маловероятно | Это запрещено | Это ожидаемо","Это маловероятно","Unlikely — вряд ли случится."]
+    ]],
+    ["Финальный аккорд",[
+      ["choice","Как попросить собеседника перефразировать?","Can you prove it? | Could you put that another way? | Is that final? | Where were we?","Could you put that another way?","Put something another way — выразить иначе."],
+      ["gap","Not only did she finish, ___ she also won.","so | and then | or | but","but","Парная конструкция not only… but also…"],
+      ["build","Собери: «Практика даёт результат».","a | makes | Practice | difference","Practice makes a difference","Make a difference — давать заметный результат."]
+    ]]
+  ]}
+]
